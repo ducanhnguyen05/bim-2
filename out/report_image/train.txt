@@ -1,0 +1,1 @@
+data/obj_train_data/16__placed_000.png

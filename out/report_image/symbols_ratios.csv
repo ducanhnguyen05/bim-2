@@ -1,0 +1,14 @@
+symbol_path,src_page_w,src_page_h,crop_w,crop_h,ratio_w,ratio_h
+/home/user/persistent/BIMBOM/out/manual_crops/antenna.png,16555,11694,87,126,0.005255209906372697,0.0107747562852745
+/home/user/persistent/BIMBOM/out/manual_crops/junction_box.png,16555,11694,39,39,0.002355783751132588,0.0033350436121087736
+/home/user/persistent/BIMBOM/out/manual_crops/lamp_point.png,16555,11694,109,109,0.0065841135608577465,0.009321019326150162
+/home/user/persistent/BIMBOM/out/manual_crops/lamp_point2.png,16555,11694,112,156,0.006765327695560253,0.013340174448435094
+/home/user/persistent/BIMBOM/out/manual_crops/light_diamond.png,16555,11694,166,166,0.010027182120205376,0.014195313836155294
+/home/user/persistent/BIMBOM/out/manual_crops/light_dot.png,16555,11694,88,88,0.0053156146179402,0.0075252266119377
+/home/user/persistent/BIMBOM/out/manual_crops/smoke_alarm.png,16555,11694,187,98,0.011295681063122924,0.008380365999657944
+/home/user/persistent/BIMBOM/out/manual_crops/socket.png,16555,11694,87,90,0.005255209906372697,0.007696254489481785
+/home/user/persistent/BIMBOM/out/manual_crops/switch_diamond.png,16555,11694,135,90,0.008154636061612805,0.007696254489481785
+/home/user/persistent/BIMBOM/out/manual_crops/switch_double.png,16555,11694,134,132,0.008094231350045304,0.011287839917906618
+/home/user/persistent/BIMBOM/out/manual_crops/switch.png,16555,11694,91,89,0.0054968287526427064,0.0076107405507097655
+/home/user/persistent/BIMBOM/out/manual_crops/T.png,16555,11694,95,84,0.005738447598912715,0.007183170856849667
+/home/user/persistent/BIMBOM/out/manual_crops/transformer.png,16555,11694,107,139,0.0064633041377227425,0.011886437489310758
